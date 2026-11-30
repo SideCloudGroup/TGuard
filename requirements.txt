@@ -17,7 +17,7 @@ sqlalchemy[asyncio]==2.0.52
 toml==0.10.2
 
 # Captcha validation
-httpx==0.28.1
+httpx==0.29.0
 
 # Security
 python-multipart==0.0.32
