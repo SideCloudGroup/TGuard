@@ -23,7 +23,7 @@ httpx==0.28.1
 python-multipart==0.0.32
 cryptography==50.0.2
 # Revokes compromised eMudhra intermediates
-certifi>=2026.10.19
+certifi>=2026.11.20
 
 # Development
 python-dotenv==1.2.4
